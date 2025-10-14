@@ -1,70 +1,75 @@
-# Getting Started with Create React App
+# ArgentBank
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Présentation
 
-## Available Scripts
+ArgentBank est une application bancaire front-end moderne, développée en React, permettant aux utilisateurs de gérer leurs comptes en toute sécurité. Ce projet a été réalisé dans le cadre d’un exercice de formation pour démontrer une intégration complète React/Redux/API REST, avec un focus sur la performance, l’ergonomie et la sécurité.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## Fonctionnalités
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Connexion sécurisée des utilisateurs
+- Consultation du solde et des transactions pour chaque compte
+- Modification des informations utilisateur (profil)
+- Navigation fluide en Single Page Application (SPA)
+- Gestion centralisée de l’état avec Redux
+- Appels asynchrones à une API REST
+- Responsive design et accessibilité renforcée
+- Gestion des erreurs et affichage de messages adaptés
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## Stack technique
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **React** (SPA)
+- **Redux Toolkit**
+- **JavaScript (ES6+)**
+- **API REST**
+- **React Router**
+- **CSS Modules / SASS**
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Installation & utilisation
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Prérequis
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- Node.js (16+ recommandé)
+- npm ou yarn
 
-### `npm run eject`
+### Installation
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+1. **Cloner le dépôt**
+2. **Installer les dépendances**
+3. **Lancer le serveur de développement**
+4. **Démarrer le backend** (voir la documentation backend du projet pour la config API).
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Structure du projet
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+- `/src/components` : Composants UI réutilisables
+- `/src/pages` : Pages principales (Accueil, Dashboard, Profil…)
+- `/src/redux` : Store Redux & slices
+- `/src/services` : Fonctions d’appel à l’API
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Bonnes pratiques
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- Séparation stricte des responsabilités par feature
+- Gestion des tokens utilisateurs côté front
+- Accessibilité (labels explicites, navigation clavier, contraste)
+- Qualité de code (linting, modularisation, conventions)
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## Auteur
 
-### Analyzing the Bundle Size
+Claire PRIN-GUENON  
+[https://www.linkedin.com/in/claire-prin-guenon-a885461b5/](https://www.linkedin.com/in/claire-prin-guenon-a885461b5/)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+> Ce projet illustre la maîtrise de React, Redux, des API REST et des bonnes pratiques front-end pour la FinTech. Toute contribution est la bienvenue via pull request !
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
